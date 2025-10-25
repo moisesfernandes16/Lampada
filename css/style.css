@@ -1,0 +1,59 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    height: 100vh;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    background-color: rgb(0, 0, 0);
+   
+}
+
+img {
+    width: 244px;
+    transform: rotate(3.142rad);
+}
+.lampada{
+    border:0; 
+    border-radius: 0;
+}
+div {
+    border: solid 3px gray;
+    border-radius: 15px;
+    padding:    20px;
+    padding-top: 0px;
+    width: 250px;
+}
+
+button {
+    background-color: black;
+    color: white;
+    width: 244px;
+    height: 40px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+#btnTrocar{
+display: none;
+}
+#btnAjuda{
+    position: absolute;
+    top: 41%;
+    left: 58%;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+#Ajuda{
+    width: 60px;
+    height: 100px; 
+    position: absolute;
+    left: 50%;
+    top: 50%;
+}
